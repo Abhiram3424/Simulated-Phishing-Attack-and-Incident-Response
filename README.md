@@ -24,18 +24,10 @@ This project demonstrates a simulated phishing attack conducted in a controlled 
 - Kali Linux
 - GoPhish
 - VirtualBox
-- Windows 11 VM
+- Windows 10 VM (Optional)
 - HTML
 - SMTP
 - Wireshark (Optional)
-
----
-
-## 📂 Project Status
-
-🚧 Currently In Progress
-
-The repository will be updated as each phase of the project is completed.
 
 ---
 
